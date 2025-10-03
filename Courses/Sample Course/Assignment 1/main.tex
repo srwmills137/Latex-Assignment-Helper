@@ -1,0 +1,25 @@
+\documentclass{article}
+
+\usepackage[letterpaper, margin=3cm]{geometry}
+\usepackage{fancyhdr}
+
+\usepackage{amsmath}
+
+\input{../../../Sources/Macros/Questions.tex}
+\input{../../../Sources/Macros/General.tex}
+
+\pagestyle{fancy}
+\chead{{\bf Sample Course} - Assignment 1 \\ Question \thequestion}
+\setlength{\headheight}{23pt}
+\fancyfoot[C]{\thepage}
+
+\begin{document}
+
+\newcounter{question}
+\newcounter{questionpart}[question]
+
+\include{Question 1.tex}
+
+\include{Question 2.tex}
+
+\end{document}

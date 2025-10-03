@@ -1,0 +1,7 @@
+{
+    "course" : "Sample Course",
+    "assignment": 1,
+    "questions": 2,
+    "packages": ["amsmath"],
+    "macros": ["General"]
+}

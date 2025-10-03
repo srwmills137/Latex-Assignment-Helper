@@ -1,0 +1,16 @@
+% Commands for formatting questions and solutions
+
+\newcommand{\Question}{
+    \stepcounter{question}
+    \setcounter{page}{1}
+    \section*{Question \thequestion}
+}
+
+\newcommand{\QuestionPart}{
+    \stepcounter{questionpart}
+    \subsubsection*{Part (\alph{questionpart})}
+}
+
+\newcommand{\Solution}{
+    \subsection*{Solution}
+}
